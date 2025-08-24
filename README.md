@@ -1,4 +1,4 @@
-# Biteshift 
+# Bitespeed
 
 A visual pipeline editor with draggable nodes, built with React and FastAPI, featuring a modern gradient-based UI design.
 
